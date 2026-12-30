@@ -2,6 +2,8 @@
 
 Warm tones. Zero visual noise. - [Flynt](https://flynt-theme.github.io/flynt) for [Fish](https://fishshell.com).
 
+
+![Flynt dark and light](assets/screenshot.png)
 ## Install
 
 ### With Fisher (recommended)
