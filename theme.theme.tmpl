@@ -1,0 +1,45 @@
+---
+output: flynt-{{ .variant }}.theme
+---
+# name: '{{ .label }}'
+# url: 'https://github.com/flynt-theme/flynt-fish'
+# preferred_background: {{ nohash .bg }}
+
+# Syntax Highlighting
+fish_color_normal {{ nohash .tx2 }}
+fish_color_command {{ nohash .amber }}
+fish_color_keyword {{ nohash .tx4 }}
+fish_color_quote {{ nohash .delft }}
+fish_color_redirection {{ nohash .rose }}
+fish_color_end {{ nohash .rose }}
+fish_color_error {{ nohash .ember }}
+fish_color_param {{ nohash .tx2 }}
+fish_color_option {{ nohash .tx3 }}
+fish_color_comment {{ nohash .tx5 }} --italics
+fish_color_selection --background={{ nohash .bg3 }}
+fish_color_operator {{ nohash .rose }}
+fish_color_escape {{ nohash .iris }}
+fish_color_autosuggestion {{ nohash .tx5 }}
+fish_color_valid_path --underline
+fish_color_search_match --background={{ nohash .bg3 }}
+fish_color_cancel {{ nohash .ember }}
+fish_color_gray {{ nohash .tx5 }}
+fish_color_history_current --bold
+
+# Prompt
+fish_color_cwd {{ nohash .moss }}
+fish_color_cwd_root {{ nohash .ember }}
+fish_color_user {{ nohash .moss }}
+fish_color_host {{ nohash .teal }}
+fish_color_host_remote {{ nohash .clay }}
+fish_color_status {{ nohash .ember }}
+
+# Completion Pager
+fish_pager_color_progress {{ nohash .tx5 }} --background={{ nohash .bg2 }}
+fish_pager_color_prefix {{ nohash .amber }} --bold --underline
+fish_pager_color_completion {{ nohash .tx2 }}
+fish_pager_color_description {{ nohash .tx4 }}
+fish_pager_color_selected_background --background={{ nohash .bg3 }}
+fish_pager_color_selected_prefix {{ nohash .amber }} --bold --underline
+fish_pager_color_selected_completion {{ nohash .tx }}
+fish_pager_color_selected_description {{ nohash .tx3 }}

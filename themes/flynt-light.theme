@@ -1,0 +1,42 @@
+# name: 'Flynt Light'
+# url: 'https://github.com/flynt-theme/flynt-fish'
+# preferred_background: FAF6E9
+
+# Syntax Highlighting
+fish_color_normal 3D3228
+fish_color_command 8B5F05
+fish_color_keyword 7F705F
+fish_color_quote 236489
+fish_color_redirection 983555
+fish_color_end 983555
+fish_color_error A7281B
+fish_color_param 3D3228
+fish_color_option 6A5C4C
+fish_color_comment 948877 --italics
+fish_color_selection --background=E2DCCB
+fish_color_operator 983555
+fish_color_escape 595396
+fish_color_autosuggestion 948877
+fish_color_valid_path --underline
+fish_color_search_match --background=E2DCCB
+fish_color_cancel A7281B
+fish_color_gray 948877
+fish_color_history_current --bold
+
+# Prompt
+fish_color_cwd 636912
+fish_color_cwd_root A7281B
+fish_color_user 636912
+fish_color_host 056C65
+fish_color_host_remote 9D4C14
+fish_color_status A7281B
+
+# Completion Pager
+fish_pager_color_progress 948877 --background=EFEAD9
+fish_pager_color_prefix 8B5F05 --bold --underline
+fish_pager_color_completion 3D3228
+fish_pager_color_description 7F705F
+fish_pager_color_selected_background --background=E2DCCB
+fish_pager_color_selected_prefix 8B5F05 --bold --underline
+fish_pager_color_selected_completion 1A1512
+fish_pager_color_selected_description 6A5C4C
